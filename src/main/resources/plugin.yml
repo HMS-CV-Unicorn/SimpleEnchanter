@@ -1,0 +1,9 @@
+name: Enchanter
+main: io.saratoga.enchanter.EnchanterPlugin
+version: 1.0
+api-version: 1.21
+commands:
+  enchanter:
+    description: add enchantments to offhand tools
+    usage: /enchanter <player> add <enchant> <level>
+    permission: enchanter.use

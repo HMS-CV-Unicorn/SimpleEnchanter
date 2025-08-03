@@ -4,18 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="3140efae-0b39-44ba-82d9-14b6d294643a" name="変更" comment="">
-      <change afterPath="D:/Enchanter/.idea/.gitignore" afterDir="false" />
-      <change afterPath="D:/Enchanter/.idea/gradle.xml" afterDir="false" />
-      <change afterPath="D:/Enchanter/.idea/misc.xml" afterDir="false" />
-      <change afterPath="D:/Enchanter/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="D:/Enchanter/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="D:/Enchanter/build.gradle" afterDir="false" />
-      <change afterPath="D:/Enchanter/settings.gradle" afterDir="false" />
-      <change afterPath="D:/Enchanter/src/main/java/io/saratoga/enchanter/EnchanterCommand.java" afterDir="false" />
-      <change afterPath="D:/Enchanter/src/main/java/io/saratoga/enchanter/EnchanterPlugin.java" afterDir="false" />
-      <change afterPath="D:/Enchanter/src/main/resources/items.yml" afterDir="false" />
-      <change afterPath="D:/Enchanter/src/main/resources/plugin.yml" afterDir="false" />
+    <list default="true" id="3140efae-0b39-44ba-82d9-14b6d294643a" name="変更" comment="Initial Commit">
+      <change beforePath="D:/Enchanter/.idea/workspace.xml" beforeDir="false" afterPath="D:/Enchanter/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -80,6 +70,18 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="D:/Enchanter" />
   </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "HMS-CV-Unicorn"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/HMS-CV-Unicorn/SimpleEnchanter.git",
+    "accountId": "5c8ec35a-dd0a-4192-b33e-bf5761c4f915"
+  }
+}]]></component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 7
 }</component>
@@ -214,6 +216,30 @@
       <option name="presentableId" value="Default" />
       <updated>1736303799753</updated>
     </task>
+    <task id="LOCAL-00001" summary="Initial Commit">
+      <option name="closed" value="true" />
+      <created>1754207098636</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1754207098636</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Initial Commit" />
+    <option name="LAST_COMMIT_MESSAGE" value="Initial Commit" />
   </component>
 </project>
